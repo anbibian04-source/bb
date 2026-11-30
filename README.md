@@ -2,12 +2,6 @@
 
 > 코드와 결과는 모두 [`final_project/`](final_project/) 폴더에 있습니다. 아래 경로는 모두 `final_project/` 기준이며, 실행 명령은 `cd final_project` 후에 입력합니다.
 
-MediaPipe BlazePose 로 춤 영상에서 3D 모션을 추출하고, 문제를 분석한 뒤 후처리해 **Unity 캐릭터에서 자연스럽게 재생되도록** 만든 과제입니다.
-
-- 영상: CORTIS – REDRED 안무 거울모드 (YouTube Shorts `wxtKuyFD09k`), 1080×1920 · 30 fps · 997 frames · BlazePose 33 landmarks
-- 보고서: `[보고서 PDF 링크]`
-- Unity 데모 영상: `[영상 링크]`
-
 
 ## ✅ 교수님 확인 가이드 (5분)
 
@@ -78,9 +72,6 @@ Raw ──► Professor's Baseline (비교군: 높이만 보정)
        5 X자로 가려진 팔 복원 (수동 2D 키프레임 26개)
        6 팔 앞뒤 깊이 부호 보정 (Viterbi)
 ```
-
-**왜 Final 단계가 필요했나:** My Implementation 은 데이터상으로는 깨끗하지만, Unity 는 좌표를 그대로 쓰지 않고 *뼈 방향 × Ch35 캐릭터 뼈 길이*로 몸을 다시 만듭니다. 그래서 캐릭터에서는 여전히 발이 바닥 아래로 내려가고(861 / 997 프레임) 팔이 몸통을 뚫었습니다(212 프레임). 교수님 `BlazeDataExtraction.cs` 의 배치 방식과 Ch35 뼈대(`scripts/final/ch35_skeleton.json`)를 Python 으로 재현해 캐릭터 기준으로 검사·보정했습니다. Unity 프로젝트 자체는 수정하지 않았습니다.
-
 ---
 
 ## 5. 결과 요약 (`data/output/final/comparison.csv`)
