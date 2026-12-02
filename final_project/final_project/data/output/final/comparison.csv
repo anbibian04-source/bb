@@ -1,6 +1,0 @@
-﻿version,jitter_mm,acc_rms_mm,spikes,shoulder_flips,bone_cv_pct,unity_foot_penetration_frames,unity_foot_penetration_max_cm,unity_planted_foot_gap_median_cm,unity_arm_in_torso_frames,arm_angle_error_vs_2d_deg
-Raw,29.22,118.4,547,13,11.71,997,112.32,-95.96,196,8.17
-Professor Baseline,29.22,118.4,547,13,11.71,956,28.16,-4.65,196,8.17
-Improve 1 Temporal,22.56,78.97,115,0,11.7,861,23.44,-3.3,191,8.24
-Improve 2 XCross+ArmDepth,22.56,75.64,113,0,11.67,861,23.44,-3.3,212,7.89
-Final,23.41,80.29,117,0,12.19,0,0.0,1.04,12,4.59

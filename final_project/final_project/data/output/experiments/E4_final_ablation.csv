@@ -1,6 +1,0 @@
-variant,jitter_mm,acc_rms_mm,spikes,shoulder_flips,bone_cv_pct,unity_foot_penetration_frames,unity_foot_penetration_max_cm,unity_planted_foot_gap_median_cm,unity_arm_in_torso_frames,arm_angle_error_vs_2d_deg,behind_waist_frames,hand_speed_min,hand_speed_mean,lag_max,rom_mean,rom_min
-Final (all),23.41,80.29,117,0,12.19,0,0.0,1.04,12,4.59,2,70.18,97.12,0,97.22,92.78
-− 2D arm alignment (⑦),23.41,80.24,117,0,12.3,0,0.0,1.04,11,9.11,3,69.57,96.55,0,96.33,92.78
-− symmetric arms (⑧),23.41,80.33,117,0,12.14,0,0.0,1.04,12,4.23,2,70.18,97.12,0,97.1,92.78
-− hand / leg limits (⑨),23.41,78.5,115,0,11.8,0,0.0,1.04,14,4.39,2,70.16,97.58,0,97.2,92.78
-− Unity rig fitting (⑩),22.56,77.9,120,0,12.07,861,23.44,-3.3,238,4.27,159,70.18,96.04,0,97.76,93.18

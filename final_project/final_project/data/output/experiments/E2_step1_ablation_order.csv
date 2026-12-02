@@ -1,8 +1,0 @@
-variant,jitter_mm,acc_rms_mm,spikes,shoulder_flips,bone_cv_pct,hand_speed_min,hand_speed_mean,lag_max,rom_mean,rom_min
-Raw,29.22,118.4,547,13,11.71,100.0,100.0,0,100.0,100.0
-Full intermediate step 1,22.56,78.97,115,0,11.7,90.31,98.48,0,96.92,93.18
-− L/R label correction,22.43,79.59,79,2,11.56,90.31,98.51,0,98.11,95.74
-− Hampel outliers,22.56,82.1,147,0,11.73,89.9,97.84,0,96.9,93.25
-− torso-flip interpolation,23.94,81.42,167,4,11.74,90.31,98.45,0,97.31,93.65
-− smoothing,24.91,101.92,269,0,11.7,100.0,100.0,0,97.37,93.71
-smoothing before L/R fix,23.35,85.84,152,2,11.8,89.9,97.82,0,98.06,95.72
